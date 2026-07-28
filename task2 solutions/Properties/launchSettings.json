@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "task2 solutions": {
+      "commandName": "Project"
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    }
+  }
+}
